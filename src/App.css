@@ -1,0 +1,23 @@
+
+
+
+.container{
+
+    display: grid;
+
+
+    grid-template-columns: repeat(1,1fr);
+
+
+    place-content: start end;
+    place-items:   center  center;
+
+    gap:0.5rem;
+
+
+
+    min-height:100dvh
+
+
+}
+
